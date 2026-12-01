@@ -1,5 +1,5 @@
 --[[
-ps99_mailbox.lua  --  Pet Simulator 99 mailbox automation
+ps99_booth.lua  --  Pet Simulator 99 mailbox automation
 Target recipient : ebe_kaciran06   (CONFIG.RECIPIENT)
 Context          : executor (LocalScript, identity 2), own account only
  
